@@ -20,4 +20,4 @@ INSERT INTO `gry` (`id`, `tytul`, `gatunek`, `platforma`, `rok`, `ocena`, `opis`
 (3, 'Forza Horizon 5', 'Wyścigowa', 'PC / Xbox', 2021, 8.7, 'Dynamiczna gra wyścigowa w otwartym świecie Meksyku.', '2026-11-30 16:14:53', 'e10b50f318b8ee9d52cb071b3ca88c2d.webp'),
 (5, 'Hogwarts Legacy', 'Przygodowa', 'PC / PlayStation 5', 2023, 8.4, 'Przygoda w magicznym świecie inspirowanym uniwersum czarodziejów.', '2026-11-30 16:14:53', '7bca2816090c45617965d021b0fb9efd.png'),
 (6, 'Manhunt', 'Akcja', 'PC', 2006, 10.0, '', '2026-11-30 16:31:09', '6dc864d79cb27009dc0338eddef7470f.jpg'),
-(8, 'Among Us', 'Strategia', 'PC / Konsole', 2018, 6.7, '', '2026-11-30 16:50:02', 'fdf369f8fe8af47d71f5a68bdd2e7013.gif');
+(8, 'Among Us', 'Strategia', 'PC / Konsole', 2018, 6.7, '', '2026-11-30 16:50:02', 'ezgif-6-6dfb827faa.png');
